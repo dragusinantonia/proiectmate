@@ -1,0 +1,11 @@
+{
+  "model": "RandomForestRegressor",
+  "dataset": "synthetic_delivery_data.csv",
+  "rows": 2500,
+  "train_rows": 2000,
+  "test_rows": 500,
+  "MAE_minutes": 7.549,
+  "RMSE_minutes": 9.6,
+  "R2": 0.9495,
+  "random_state": 42
+}

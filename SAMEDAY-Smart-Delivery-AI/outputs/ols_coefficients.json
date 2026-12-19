@@ -1,0 +1,15 @@
+{
+  "features": [
+    "intercept",
+    "distance_km",
+    "packages_on_route",
+    "promised_minutes"
+  ],
+  "coefficients": [
+    7.377238,
+    0.16196,
+    0.12582,
+    0.893206
+  ],
+  "gram_matrix_determinant": 2.436946519554642e+20
+}
